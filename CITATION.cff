@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: >-
+  If you use this work, please cite it as below.
+type: software
+title: "Uniform Ax-Schanuel and Weak Zilber-Pink for Drinfeld Modules"
+abstract: >-
+  Let q be a prime power, let F_q be the finite field with q elements and let k = F_q(θ). We
+  prove the weak Zilber-Pink conjecture for products of Drinfeld F_q[T]-modules of generic
+  characteristic and arbitrary ranks defined over the algebraic closure of k. For every
+  algebraic family of subvarieties of such a product, the intersections with translates of
+  special subgroups whose dimension is larger than expected come from finitely many special
+  subgroups. The special subgroups are the connected algebraic subgroups whose preimage under
+  the exponential map is algebraic near the origin. Every sub-module is special, but not
+  conversely. We deduce this from a uniform Ax-Schanuel theorem for the exponential map, which
+  holds over every algebraically closed field containing k. We also prove Ax-Schanuel and
+  Ax-Lindemann theorems for these products, and we show that every curve that is invariant
+  under a nonconstant element of F_q[T] is a torsion translate of a special subgroup. Since
+  derivations do not detect p-th powers, the methods of characteristic zero do not apply
+  directly, and we instead use ultraproducts of fields with Hasse-Schmidt derivations. The only
+  transcendence input is an Ax-Schanuel theorem for Drinfeld modules in formal families. The
+  formalization of the main theorems in the Lean 4 proof assistant is in progress.
+authors:
+  - given-names: Aleksandar
+    family-names: Todorov
+    orcid: "https://orcid.org/0009-0004-3669-7521"
+license: Apache-2.0
+repository-code: "https://github.com/atodorov284/drinfeld-weak-zilber-pink"
+url: "https://github.com/atodorov284/drinfeld-weak-zilber-pink"
+keywords:
+  - Zilber-Pink conjecture
+  - weak CIT
+  - uniform Ax-Schanuel
+  - Ax-Lindemann
+  - Drinfeld modules
+  - unlikely intersections
+  - Hasse-Schmidt derivations
+  - positive characteristic
