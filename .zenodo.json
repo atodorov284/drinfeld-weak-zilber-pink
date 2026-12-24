@@ -2,7 +2,7 @@
   "title": "Uniform Ax-Schanuel and Weak Zilber-Pink for Drinfeld Modules",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "<p>Let $q$ be a prime power, let $\\mathbb{F}_q$ be the finite field with $q$ elements and let $k=\\mathbb{F}_q(\\theta)$. We prove the weak Zilber-Pink conjecture for products of Drinfeld $\\mathbb{F}_q[T]$-modules of generic characteristic and arbitrary ranks defined over the algebraic closure of $k$. For every algebraic family of subvarieties of such a product, the intersections with translates of special subgroups whose dimension is larger than expected come from finitely many special subgroups. The special subgroups are the connected algebraic subgroups whose preimage under the exponential map is algebraic near the origin. Every sub-module is special, but not conversely. We deduce this from a uniform Ax-Schanuel theorem for the exponential map, which holds over every algebraically closed field containing $k$. We also prove Ax-Schanuel and Ax-Lindemann theorems for these products, and we show that every curve that is invariant under a nonconstant element of $\\mathbb{F}_q[T]$ is a torsion translate of a special subgroup. Since derivations do not detect $p$-th powers, the methods of characteristic zero do not apply directly, and we instead use ultraproducts of fields with Hasse-Schmidt derivations. The only transcendence input is an Ax-Schanuel theorem for Drinfeld modules in formal families. The formalization of the main theorems in the Lean 4 proof assistant is in progress.</p>",
+  "description": "<p>Let $q$ be a prime power, let $\\mathbb{F}_q$ be the finite field with $q$ elements and let $k=\\mathbb{F}_q(\\theta)$. We prove an analogue of the weak Zilber-Pink conjecture for products of Drinfeld $\\mathbb{F}_q[T]$-modules of generic characteristic and arbitrary ranks defined over the algebraic closure of $k$. It follows from a uniform Ax-Schanuel theorem for the exponential map of such a product, which holds over every algebraically closed field containing $k$. We also prove Ax-Schanuel and Ax-Lindemann theorems for these products, and we show that every curve in such a product that is invariant under a nonconstant element of $\\mathbb{F}_q[T]$ is a torsion translate of a one-dimensional sub-module. In place of the differential fields used in characteristic zero, the proofs use ultraproducts of fields with Hasse-Schmidt derivations. The only transcendence input is an Ax-Schanuel theorem for Drinfeld modules in formal families. The results of this paper are formally verified in the Lean 4 proof assistant.</p>",
   "creators": [
     {
       "name": "Todorov, Aleksandar",
@@ -18,7 +18,10 @@
     "Drinfeld modules",
     "unlikely intersections",
     "Hasse-Schmidt derivations",
-    "positive characteristic"
+    "positive characteristic",
+    "Lean 4",
+    "Mathlib",
+    "formalization"
   ],
   "related_identifiers": [
     {
@@ -42,6 +45,12 @@
     {
       "identifier": "https://hexagonmath.org/2612.05930",
       "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hexagonmath.org/2612.07175",
+      "relation": "isIdenticalTo",
       "resource_type": "publication-preprint",
       "scheme": "url"
     }

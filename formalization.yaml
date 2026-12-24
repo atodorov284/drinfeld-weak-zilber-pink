@@ -1,0 +1,260 @@
+# Metadata for the Palomar registry (formalization.yaml v0.4).
+# Palomar admits only humans in project.authors and project.responsible_maintainers,
+# the AI systems that wrote the Lean code are credited under automation.methods.
+version: "v0.4"
+
+project:
+  name: "Uniform Ax-Schanuel and Weak Zilber-Pink for Drinfeld Modules"
+  description: |-
+    Let q be a prime power, let k = F_q(θ), and let G be a product of Drinfeld F_q[T]-modules of generic characteristic and arbitrary ranks with coefficients in the algebraic closure of k. The formalization covers the paper "Uniform Ax-Schanuel and Weak Zilber-Pink for Drinfeld Modules", which proves the analogue of weak CIT (the weak form of Zilber's conjecture on intersections with tori, the functional form of the Zilber-Pink conjecture) for G, with special subgroups in place of algebraic subgroups.
+
+    The principal results are a uniform Ax-Schanuel theorem for the exponential map of G over every algebraically closed field containing k (Theorem A), weak CIT and the finiteness of the special closures of weakly optimal subvarieties in algebraic families (Theorem B), the Ax-Schanuel and Ax-Lindemann theorems for G (Theorem C), the description of the curves invariant under a nonconstant element of F_q[T] as torsion translates of one-dimensional sub-modules (Theorem D), and the failure of weak CIT in special characteristic (Theorem E). The proofs use ultraproducts of fields with Hasse-Schmidt derivations in place of differential fields.
+
+    The transcendence input is Theorem 1(a) of the earlier preprint "A Unified Schanuel Inequality for Drinfeld Modules", whose formalization is part of this repository. The statements that use it assume Pink's open image theorem and the Tate conjecture for Drinfeld modules, which the earlier preprint uses as published theorems, as the hypotheses H_Pink and H_Tate. Theorems D and E are unconditional.
+  authors:
+    - "Aleksandar Todorov"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Aleksandar Todorov"
+
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11G09"   # Drinfeld modules, higher-dimensional motives
+    - "11J93"   # Transcendence theory of Drinfeld and t-modules
+    - "14G17"   # Positive characteristic ground fields in algebraic geometry
+    - "03C60"   # Model-theoretic algebra
+    - "03B35"   # Mechanization of proofs and logical operations
+
+sources:
+  - title: "Uniform Ax-Schanuel and Weak Zilber-Pink for Drinfeld Modules"
+    authors:
+      - "Aleksandar Todorov"
+    type: "preprint"
+    location: "Hexagon preprint hexagon:2612.07175 (2026), https://hexagonmath.org/2612.07175"
+    relationship: "formalizes"
+    note: >-
+      The accompanying preprint, included in this repository as a PDF. Theorems A to E and the results of Sections 3 to 7 listed in the
+      README are formalized. The selected Comparator statements are Theorems A to E, the
+      analytic Ax-Schanuel theorem, the formal part of Proposition 4.4, parts of Lemma 3.3,
+      Corollaries 3.5 and 6.5, and supporting statements.
+  - title: "A Unified Schanuel Inequality for Drinfeld Modules"
+    authors:
+      - "Aleksandar Todorov"
+    type: "preprint"
+    location: "Hexagon preprint hexagon:2612.05993 (2026), https://hexagonmath.org/2612.05993"
+    relationship: "background"
+    note: >-
+      Earlier work of the author. Its Theorem 1(a) in setting (F) is the transcendence input of
+      Theorem C. Its formalization (doi:10.5281/zenodo.25572795) is copied into
+      DrinfeldWeakZilberPink/Unified, as far as the proofs use it, and the shared definitions are
+      a verbatim excerpt of its Defs.lean.
+  - title: "Exponential sums equations and the Schanuel conjecture"
+    authors:
+      - "Boris Zilber"
+    id: "doi:10.1112/S0024610701002861"
+    type: "paper"
+    location: "Corollary 3"
+    relationship: "background"
+    note: "Weak CIT for tori, of which Theorem B(a) is the analogue."
+  - title: "The theory of the exponential differential equations of semiabelian varieties"
+    authors:
+      - "Jonathan Kirby"
+    id: "doi:10.1007/s00029-009-0001-7"
+    type: "paper"
+    location: "Theorems 4.3 and 4.6"
+    relationship: "background"
+    note: >-
+      The uniform Schanuel property and weak CIT for semiabelian varieties in characteristic
+      zero, of which Theorems A and B are the analogues. Kirby argues by compactness in
+      differential fields, which the paper replaces by ultraproducts of Hasse-Schmidt fields.
+  - title: "Applications of the hyperbolic Ax-Schanuel conjecture"
+    authors:
+      - "Christopher Daw"
+      - "Jinbo Ren"
+    id: "doi:10.1112/S0010437X1800725X"
+    type: "paper"
+    location: "Proposition 6.3"
+    relationship: "background"
+    note: "The finiteness of weakly optimal closures, of which Theorem B(b) is the analogue."
+  - title: "The Pila-Zannier strategy for Drinfeld modules and Drinfeld modular curves"
+    authors:
+      - "Gal Binyamini"
+      - "Dmitry Novikov"
+      - "Francesco Maria Saettone"
+    id: "arXiv:2607.19952"
+    type: "preprint"
+    location: "Theorem 3.1 and Example 3.5"
+    relationship: "background"
+    note: >-
+      An Ax-Lindemann theorem for two Drinfeld modules of equal rank, which Theorem C extends to
+      any number of factors of any ranks for modules with algebraic coefficients, and the example
+      showing that sub-modules alone do not suffice for unequal ranks, which is Example 3.7.
+  - title: "Unlikely intersections for Drinfeld modules: André-Oort, uniform Bogomolov, and Zilber-Pink in special characteristic"
+    authors:
+      - "Dakota Charles Baker"
+    id: "doi:10.5281/zenodo.25553629"
+    type: "preprint"
+    location: "Theorem 3"
+    relationship: "background"
+    note: >-
+      Counterexamples to the full Zilber-Pink conjecture in special characteristic. Proposition
+      7.5 of the paper shows that they do not contradict weak CIT, and Theorem E gives a
+      counterexample to weak CIT itself.
+  - title: "The Mumford-Tate conjecture for Drinfeld-modules"
+    authors:
+      - "Richard Pink"
+    type: "paper"
+    location: "Publ. Res. Inst. Math. Sci. 33 (1997), 393-425, Theorem 0.2"
+    relationship: "background"
+    note: "The open image theorem, assumed as the hypothesis H_Pink."
+  - title: "Image of the group ring of the Galois representation associated to Drinfeld modules"
+    authors:
+      - "Richard Pink"
+      - "Egon Rütsche"
+    type: "paper"
+    location: "J. Number Theory 129 (2009), 866-881, Theorem 1.1"
+    relationship: "background"
+    note: >-
+      The Tate conjecture for Drinfeld modules, proved by Taguchi (Proc. Amer. Math. Soc. 123
+      (1995), J. Number Theory 60 (1996)) and by Tamagawa (1994), for homomorphisms between two
+      Drinfeld modules over a finitely generated field, in the form stated in Theorem 1.1. This
+      is the form assumed as the hypothesis H_Tate, as in the earlier preprint.
+
+status:
+  scope: >-
+    Theorems A to E of the preprint are formalized, together with Lemmas 3.3, 3.4, 5.5 and 5.6,
+    Corollaries 3.5 and 6.5, Theorems 4.1 to 4.3, 5.7, 5.11, 6.1, 6.4 and 7.9, Theorem 7.7
+    except the assertion that the curve is defined over the algebraic closure of k (the point
+    x_0 is), the formal part of Proposition 4.4, and Propositions 4.5, 5.10 and 7.4. The
+    Comparator configuration selects the uniform Ax-Schanuel theorem (Theorem 5.1), weak CIT,
+    the finiteness of weakly optimal closures, the anomalous locus, the formal and analytic
+    Ax-Schanuel theorems, the Ax-Lindemann theorem in both forms, the formal part of the
+    intrinsic characterization of special subgroups, the comparison of special subgroups with
+    sub-modules, the special closure, the structure of special subgroups (Lemma 3.3(b)), the
+    invariant curves, the counterexample in special characteristic, and supporting statements
+    that show the hypotheses other than H_Pink and H_Tate can be met. The statements that use
+    Theorem 1(a) of the earlier preprint assume Pink's open image theorem and the Tate
+    conjecture for Drinfeld modules as the hypotheses H_Pink and H_Tate.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "DrinfeldWeakZilberPink.UAS"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.weakCIT"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.optimal"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.formalAS"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.AL_maximal"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.special_eq_submodule_iff"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.invariant"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.specialchar_counterexample"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.analyticAS"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.AL"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.intrinsic"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "DrinfeldWeakZilberPink.anomalous"
+      file: "DrinfeldWeakZilberPink/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Claude Opus 5.5 (Anthropic)"
+        - "Claude Sonnet 5.5 (Anthropic)"
+      framework: "Claude Code"
+      prompting_notes: >-
+        Proof development, statement review, integration and assembly, under human direction.
+  notes: >-
+    All of this work was carried out with Claude (Anthropic), mainly Claude Opus 5.5, under the
+    direction of A. Todorov: developing the mathematics and proofs, checking them through
+    independent AI reviews, preparing the manuscript, and writing the Lean code, which is checked
+    by the Lean kernel. Todorov directed and checked the work and takes full responsibility for
+    its content.
+
+fidelity:
+  divergences: >-
+    The algebraic closure of k is any algebraically closed algebraic extension Kb of k, and the
+    fields C range over the algebraically closed Kb-algebras in one universe, in which H_Pink and
+    H_Tate are also quantified. Varieties are sets of C-points cut out by ideals of polynomials,
+    and parameter varieties are closed subsets of affine space (points outside a parameter
+    variety have empty fibres). A formal family is S = C[[X_1,...,X_n]]/p for a prime p, with
+    x_i = X_i mod p, and lower bounds for transcendence degrees are stated in the equivalent
+    finite-subset form: for every h at most the Krull dimension of S, some h + dim L_x of the
+    x_i and e_G(x)_i are algebraically independent. E-rational subspaces are encoded by relation
+    systems R with L = R^⊥. The special subgroup H_L is the set of C-points where every
+    polynomial f vanishes with f(e_G(x)) = 0 for all formal families (S, x) with
+    ν(x) ∈ L ⊗ Frac S, which is the criterion of Lemma 3.4, instead of the identity component of
+    π^{-1}(e(L)) of Definition 3.2 (the map π is not formalized). The selected statements
+    special_isConnAlgSubgroup (H_L is a connected algebraic subgroup of dimension dim L) and
+    special_exp_image (e_G(S_L) = H_L over every field in CinfField) identify it with Definition
+    3.2, by Lemma 3.3(b). Sub-Φ-modules are the connected algebraic subgroups stable under Φ_T,
+    as in the paper. The families of Theorem B
+    have irreducible fibres over every C, as in the paper's parametric families. In the analytic
+    statements the polydisc is centred at 0 and the analytic subvariety is the zero set of a
+    prime of the affinoid algebra, which covers the irreducible components of the paper, and
+    C_∞ is replaced by every field with the properties of C_∞ listed in the class CinfField.
+    Corollary 6.5 asserts that the anomalous locus is the explicit union over some finite set of
+    special subgroups, where the paper also identifies that set. Theorem E is stated over a
+    single algebraically closed field, which is stronger than the failure of the property for
+    all fields at once.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    The theorem statements were frozen before their proofs and audited against the manuscript by
+    independent agent sessions on 2026-12-24, including a check that the definitions are not
+    degenerate and that each release statement uses only the definitions of Defs.lean. The
+    library was checked with lake build in the Lean module system, an axiom audit printing only
+    propext, Classical.choice and Quot.sound for every theorem of Main.lean and Supporting.lean,
+    and the local Challenge/Solution comparison. No human review independent of the author has
+    been performed.

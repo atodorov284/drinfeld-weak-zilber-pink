@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DrinfeldWeakZilberPink.special_isConnAlgSubgroup",
+    "DrinfeldWeakZilberPink.special_closure",
+    "DrinfeldWeakZilberPink.UAS",
+    "DrinfeldWeakZilberPink.weakCIT",
+    "DrinfeldWeakZilberPink.optimal",
+    "DrinfeldWeakZilberPink.formalAS",
+    "DrinfeldWeakZilberPink.analyticAS",
+    "DrinfeldWeakZilberPink.AL",
+    "DrinfeldWeakZilberPink.AL_maximal",
+    "DrinfeldWeakZilberPink.special_eq_submodule_iff",
+    "DrinfeldWeakZilberPink.intrinsic",
+    "DrinfeldWeakZilberPink.invariant",
+    "DrinfeldWeakZilberPink.specialchar_counterexample",
+    "DrinfeldWeakZilberPink.weaklySpecial_closure",
+    "DrinfeldWeakZilberPink.anomalous",
+    "DrinfeldWeakZilberPink.special_exp_image",
+    "DrinfeldWeakZilberPink.exists_prodModule_of",
+    "DrinfeldWeakZilberPink.exists_cinfField_kb",
+    "DrinfeldWeakZilberPink.weakCIT_family_nonvacuous",
+    "DrinfeldWeakZilberPink.specialChar_hyps_nonvacuous"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
