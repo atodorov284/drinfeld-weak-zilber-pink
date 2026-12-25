@@ -2,6 +2,7 @@
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Lean](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://github.com/leanprover/lean4)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-25-000061.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000061&version=1)
 
 This repository contains the preprint *Uniform Ax-Schanuel and Weak Zilber-Pink for Drinfeld
 Modules* by A. Todorov, Hexagon preprint
@@ -12,6 +13,9 @@ Theorems A to E, and the other results listed under [Lean statements](#lean-stat
 formalized, with no `sorry` and only the standard axioms. The statements that rest on the Ax-Schanuel theorem of the
 earlier preprint use Pink's open image theorem and the Tate conjecture for Drinfeld modules as
 hypotheses (see [Hypotheses](#hypotheses)).
+
+> **Status.** The formalization is registered in Palomar as
+> [entry PALOMAR-2026-12-25-000061, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000061&version=1).
 
 ## Abstract
 
